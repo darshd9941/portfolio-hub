@@ -10,6 +10,14 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // The homepage is the static redesign in public/v2. The other routes stay as Next pages.
+  async rewrites() {
+    return {
+      beforeFiles: [{ source: "/", destination: "/v2/index.html" }],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   turbopack: {
     root: __dirname,
   },

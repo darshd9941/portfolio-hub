@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darsh — Designer, motion editor, creative technologist</title>
+<meta name="description" content="Darsh designs the frame, cuts the film, and automates the boring bit. Motion, editing, campaign design and creative tools from Ahmedabad, India.">
+<meta name="theme-color" content="#0A0A09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/v2/styles.css">
+</head>
+<body class="is-loading">
+
+<!-- Preloader: a curtain that opens -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__panel loader__panel--l"></div>
+  <div class="loader__panel loader__panel--r"></div>
+  <div class="loader__inner">
+    <span class="loader__word">darsh<em>.</em></span>
+    <span class="loader__count"><span id="count">0</span>%</span>
+  </div>
+</div>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="nav__logo" data-magnetic>darsh<em>.</em></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#films">Films</a>
+    <a href="#campaigns">Campaigns</a>
+    <a href="#lab">Lab</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="nav__meta">
+    <span class="mono"><span class="dot"></span>Available</span>
+    <span class="mono nav__clock">AMD <span data-clock>--:--</span></span>
+    <a href="#contact" class="btn btn--ink" data-magnetic>Say hello</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Intro">
+    <canvas class="hero__gl" data-cursor="Next" aria-hidden="true"></canvas>
+    <video class="hero__fallback" muted loop playsinline autoplay aria-hidden="true"></video>
+    <div class="hero__shade" aria-hidden="true"></div>
+
+    <div class="hero__top">
+      <p class="hero__kicker mono reveal-up">Designer · Motion editor · Creative technologist<br>Ahmedabad, IN — Showreel 2026</p>
+      <p class="hero__lede reveal-up">Ads that move, edits that land, and small tools that make the twelve sizes, three formats and last-minute revision stop hurting.</p>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="line"><span>I design the frame,</span></span>
+      <span class="line"><span>cut the <em>film</em> &amp;</span></span>
+      <span class="line"><span>automate the <em>boring</em> bit</span></span>
+    </h1>
+
+    <div class="hero__foot mono reveal-up">
+      <span class="hero__now"><span class="hero__idx">01 / 03</span> <span class="hero__name">Curtain Theory</span></span>
+      <span class="hero__hint">Move to bend it · click to cut to the next film</span>
+      <span><span class="hint-arrow">↓</span> Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Motion design</span><i>✶</i><span>Editing</span><i>✶</i><span>Campaign systems</span><i>✶</i><span>AI-assisted production</span><i>✶</i><span>Creative automation</span><i>✶</i>
+      <span>Motion design</span><i>✶</i><span>Editing</span><i>✶</i><span>Campaign systems</span><i>✶</i><span>AI-assisted production</span><i>✶</i><span>Creative automation</span><i>✶</i>
+    </div>
+  </div>
+
+  <!-- FILMS -->
+  <section class="films" id="films" aria-label="Films">
+    <div class="films__pin">
+      <div class="films__track">
+        <div class="films__intro">
+          <p class="mono sec-num">01 — Films</p>
+          <h2 class="sec-title">Short films,<br>cut for <em>thumbs</em>.</h2>
+          <p class="films__copy">Vertical-first pieces that behave like content first and an ad second. Hover to preview, click to watch with sound.</p>
+        </div>
+        <!-- film cards injected -->
+      </div>
+      <div class="films__progress"><span></span></div>
+    </div>
+  </section>
+
+  <!-- CAMPAIGNS -->
+  <section class="campaigns" id="campaigns" aria-label="Campaigns">
+    <div class="campaigns__head">
+      <p class="mono sec-num">02 — Campaigns</p>
+      <h2 class="sec-title"><span data-count-campaigns>14</span> campaigns.<br><em><span data-count-frames>51</span> frames</em> that sold things.</h2>
+      <p class="campaigns__copy">Visual territories built to survive more than one launch post — festival drops, product launches, seasonal sales and story ads. Hover a row to peek, click to flip through every frame.</p>
+    </div>
+    <div class="index" role="list">
+      <div class="index__row index__row--head mono" aria-hidden="true">
+        <span>No.</span><span>Campaign</span><span>Type</span><span>Format</span><span>Frames</span>
+      </div>
+      <!-- rows injected -->
+    </div>
+  </section>
+
+  <!-- LAB -->
+  <section class="lab" id="lab" aria-label="Lab">
+    <div class="lab__head">
+      <p class="mono sec-num">03 — Lab</p>
+      <h2 class="sec-title">I make the frame.<br>I also fix the <em>factory</em>.</h2>
+      <p class="lab__copy">Small open-source tools built around real production pain — captions, rough cuts, hand-offs, brand checks. Each one takes something tedious in, and gives something finished back.</p>
+    </div>
+    <article class="flagship">
+      <div class="flagship__text">
+        <p class="mono flagship__tag"><span class="dot"></span>Flagship · open source · beta</p>
+        <h3 class="flagship__name">Pocket Monitor</h3>
+        <p class="flagship__pitch">Your Premiere, After Effects or Photoshop edit, <em>live on your phone.</em></p>
+        <p class="flagship__desc">Most video is watched on a phone and edited on a big monitor. Scan a QR code and any phone on your network becomes a second Program Monitor — with sound, scrubbing and playback controls. Nothing to install on the phone, no account, no cloud.</p>
+        <ul class="flagship__feats mono">
+          <li>Reels · Shorts · TikTok frames with safe zones</li>
+          <li>Histogram · waveform · vectorscope · zebras</li>
+          <li>Several phones on one playhead</li>
+          <li>Pr · Ae · Ps — Windows</li>
+        </ul>
+        <div class="flagship__links">
+          <a class="btn btn--light" href="https://darshandj.gumroad.com/l/pocket-monitor" target="_blank" rel="noopener" data-magnetic>Get it on Gumroad ↗</a>
+          <a class="flagship__gh mono" href="https://github.com/darshd9941/open-tethery" target="_blank" rel="noopener">Source on GitHub ↗</a>
+        </div>
+      </div>
+      <div class="flagship__shots" aria-label="Pocket Monitor screenshots">
+        <img class="shot shot--panel" src="https://raw.githubusercontent.com/darshd9941/open-tethery/main/docs/images/panel.jpg" alt="Pocket Monitor panel in Premiere with a QR code and two connected phones" loading="lazy">
+        <img class="shot shot--phone shot--a" src="https://raw.githubusercontent.com/darshd9941/open-tethery/main/docs/images/reels.jpg" alt="Phone showing the edit inside an Instagram Reels frame" loading="lazy">
+        <img class="shot shot--phone shot--b" src="https://raw.githubusercontent.com/darshd9941/open-tethery/main/docs/images/scopes.jpg" alt="Phone showing a histogram and playback controls" loading="lazy">
+      </div>
+    </article>
+
+    <ol class="tools">
+      <!-- tools injected -->
+    </ol>
+    <a class="lab__all mono" href="https://github.com/darshd9941" target="_blank" rel="noopener" data-cursor="GitHub">All repos on GitHub ↗</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-label="About">
+    <p class="mono sec-num">04 — About</p>
+    <p class="about__big" data-scrub>
+      My work sits between visual design, motion, editing and creative technology. I enjoy making campaign ideas feel tangible — then building cleaner ways to produce everything that follows. I use AI as production material, never as a substitute for direction: choosing, shaping, checking and assembling until the result belongs to the project, not the model.
+    </p>
+
+    <div class="about__grid">
+      <div class="about__col">
+        <p class="mono label">Process</p>
+        <ol class="process">
+          <li><span class="mono">01</span><div><b>Brief</b><p>What's the job, really?</p></div></li>
+          <li><span class="mono">02</span><div><b>Moodboard</b><p>References, palette, type.</p></div></li>
+          <li><span class="mono">03</span><div><b>Cut &amp; design</b><p>The hero piece, done properly.</p></div></li>
+          <li><span class="mono">04</span><div><b>Variants &amp; checks</b><p>Every size and format, scripted where possible.</p></div></li>
+          <li><span class="mono">05</span><div><b>Export</b><p>Correct dimensions. Miraculously.</p></div></li>
+        </ol>
+      </div>
+      <div class="about__col">
+        <p class="mono label">Toolkit</p>
+        <ul class="kit">
+          <li><b>Ae</b>After Effects</li>
+          <li><b>Pr</b>Premiere Pro</li>
+          <li><b>Ps</b>Photoshop</li>
+          <li><b>Fi</b>Figma</li>
+          <li><b>Ai</b>Image + video AI</li>
+          <li><b>Py</b>Python</li>
+          <li><b>Js</b>ExtendScript / JS</li>
+        </ul>
+        <p class="mono label label--gap">Now</p>
+        <p class="about__now">Making things move at <b>Urban Space</b>, and going deeper into After Effects and Premiere — title design, compositing, and the editorial choices that make a piece feel intentional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-label="Contact">
+    <p class="mono sec-num">05 — Contact</p>
+    <h2 class="contact__title">
+      <span class="line"><span>Timeline on fire?</span></span>
+      <span class="line"><span><em>Send the brief.</em></span></span>
+    </h2>
+    <div class="contact__row">
+      <a class="contact__mail" href="mailto:djdarshan9941@gmail.com" data-cursor="Write">
+        <span class="contact__mail-text">djdarshan9941@gmail.com</span>
+        <span class="contact__mail-arrow">→</span>
+      </a>
+      <button class="btn btn--ghost mono" data-copy="djdarshan9941@gmail.com" data-magnetic>Copy email</button>
+    </div>
+    <div class="contact__meta">
+      <div><p class="mono label">Open to</p><p>Freelance + full-time</p></div>
+      <div><p class="mono label">Based</p><p>Ahmedabad, India · <span data-clock>--:--</span> IST</p></div>
+      <div><p class="mono label">Elsewhere</p><p><a href="https://github.com/darshd9941" target="_blank" rel="noopener">GitHub ↗</a> &nbsp; <a href="https://x.com/Darshd9941" target="_blank" rel="noopener">X ↗</a></p></div>
+    </div>
+    <footer class="footer">
+      <div class="footer__word" aria-hidden="true">darsh<em>.</em></div>
+      <div class="footer__bar mono"><span>© 2026 Darsh</span><span>Designed &amp; built with taste and a few scripts</span><a href="#top">Back to top ↑</a></div>
+    </footer>
+  </section>
+
+</main>
+
+<!-- Video modal -->
+<div class="modal modal--video" role="dialog" aria-modal="true" aria-label="Film player" hidden>
+  <button class="modal__close mono" data-close>Close ✕</button>
+  <div class="modal__stage"><video playsinline controls></video></div>
+  <p class="modal__caption mono"></p>
+</div>
+
+<!-- Gallery modal -->
+<div class="modal modal--gallery" role="dialog" aria-modal="true" aria-label="Campaign frames" hidden>
+  <button class="modal__close mono" data-close>Close ✕</button>
+  <div class="gallery">
+    <button class="gallery__nav gallery__nav--prev" aria-label="Previous frame">←</button>
+    <figure class="gallery__fig"><img alt=""></figure>
+    <button class="gallery__nav gallery__nav--next" aria-label="Next frame">→</button>
+  </div>
+  <div class="gallery__bar mono"><span class="gallery__title"></span><span class="gallery__count"></span></div>
+</div>
+
+<!-- Campaign hover preview -->
+<div class="peek" aria-hidden="true"><img alt=""></div>
+
+<div class="toast mono" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/v2/main.js"></script>
+</body>
+</html>
