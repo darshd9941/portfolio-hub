@@ -21,10 +21,10 @@
       video: "/portfolio/video/curtain-theory.mp4", poster: "/portfolio/still/curtain.jpg" },
     { title: "Payday", kind: "Motion campaign", fmt: "4:5 · Film", ar: "4/5",
       line: "A sale film cut to feel like the day the salary lands.",
-      video: "/portfolio/video/payday.mp4", poster: null },
+      video: "/portfolio/video/payday.mp4", poster: "/portfolio/still/payday.jpg" },
     { title: "Dreamy Aesthetic", kind: "Motion edit", fmt: "9:16 · 00:26", ar: "9/16",
       line: "Soft light, slow cuts, a room you want to stay in.",
-      video: "/portfolio/video/dreamy-aesthetic.mp4", poster: null },
+      video: "/portfolio/video/dreamy-aesthetic.mp4", poster: "/portfolio/still/dreamy.jpg" },
   ];
 
   const g = (slug, n) => Array.from({ length: n }, (_, i) => `/graphics/${slug}/${i + 1}.webp`);
